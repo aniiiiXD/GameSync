@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/time-game-server.dir/main.cpp.o CMakeFiles/time-game-server.dir/server.cpp.o CMakeFiles/time-game-server.dir/game_manager.cpp.o CMakeFiles/time-game-server.dir/turn_based_game.cpp.o CMakeFiles/time-game-server.dir/realtime_game.cpp.o CMakeFiles/time-game-server.dir/connection_handler.cpp.o -o time-game-server  ../common/libcommon.a 

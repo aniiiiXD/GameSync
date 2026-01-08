@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/realtime-client.dir/main.cpp.o CMakeFiles/realtime-client.dir/client.cpp.o -o realtime-client  ../common/libcommon.a 

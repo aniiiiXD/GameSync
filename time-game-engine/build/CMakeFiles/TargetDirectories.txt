@@ -1,0 +1,14 @@
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/CMakeFiles/edit_cache.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/CMakeFiles/rebuild_cache.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/common/CMakeFiles/common.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/common/CMakeFiles/edit_cache.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/common/CMakeFiles/rebuild_cache.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/server/CMakeFiles/time-game-server.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/server/CMakeFiles/edit_cache.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/server/CMakeFiles/rebuild_cache.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/client-turnbased/CMakeFiles/turnbased-client.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/client-turnbased/CMakeFiles/edit_cache.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/client-turnbased/CMakeFiles/rebuild_cache.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/client-realtime/CMakeFiles/realtime-client.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/client-realtime/CMakeFiles/edit_cache.dir
+/home/anixd/Documents/AgentTester/GameSync/time-game-engine/build/client-realtime/CMakeFiles/rebuild_cache.dir
